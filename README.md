@@ -17,12 +17,13 @@ This project demonstrates a clean, minimal NoSQL-style database API using only t
 ---
 
 ## 📁 Project Structure
-/golang-database
+
+golang-database/
 │── main.go # Example database usage + full driver implementation
 │── users/ # Auto-created on first run
 │ ├── John.json
 │ ├── Alice.json
-│ ├── ...
+│ └── ...
 
 ---
 
